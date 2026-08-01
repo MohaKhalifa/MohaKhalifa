@@ -1,1 +1,1 @@
-BSIT Student [Future University, Sudan](https://fu.edu.sd)
+BSIT Student at [The Future University, Sudan.](https://fu.edu.sd)
